@@ -1,0 +1,6 @@
+#
+serialrx_provider = CRSF
+serialrx_inverted = OFF
+serialrx_halfduplex = OFF
+serial 0 64 115200 57600 0 115200
+# 
